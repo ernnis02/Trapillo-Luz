@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOLSOS PREMIUM EN TRAPILLO</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        
+        :root {
+            --color-lila: #8a2be2;
+            --color-lila-claro: #f0e6fa;
+            --color-negro: #333;
+            --color-blanco: #fff;
+            --color-gris-claro: #f8f9fa;
+            --color-naranja: #ff7f50;
+            --color-naranja-oscuro: #ff6347;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--color-lila-claro);
+            color: var(--color-negro);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .section {
+            background-color: var(--color-blanco);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            margin-bottom: 20px;
+        }
+
+        .header-with-bg {
+            background-image: url('https://d1yei2z3i6k35z.cloudfront.net/14001006/689d13a1288ce_b7caf51dcad6de1a2e2f0fb87e38f975.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: var(--color-blanco);
+            padding: 80px 30px; 
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-with-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.3);
+            z-index: 0;
+        }
+        
+        .header-with-bg p, .header-with-bg h1 {
+            position: relative;
+            z-index: 1;
+            color: var(--color-blanco); 
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+        }
+
+        h1, h2, h3 {
+            text-align: center;
+            font-weight: 700;
+        }
+
+        h1 {
+            color: var(--color-lila);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: var(--color-negro);
+            font-size: 2rem;
+            margin-top: 0;
+        }
+        
+        .sub-headline {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--color-negro);
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .cta-button {
+            display: block;
+            width: 100%;
+            max-width: 400px;
+            margin: 20px auto;
+            padding: 15px 20px;
+            background-color: var(--color-naranja);
+            color: var(--color-blanco);
+            text-decoration: none;
+            text-align: center;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            /* Animación del botón */
+            animation: button-pulse 2s infinite ease-in-out;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            background-color: var(--color-naranja-oscuro);
+            animation: none; /* Detiene la animación al pasar el ratón */
+        }
+
+        .price-box {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .original-price {
+            font-size: 1.2rem;
+            color: #999;
+            text-decoration: line-through;
+            display: block;
+        }
+
+        .discount-price {
+            font-size: 2.5rem;
+            color: var(--color-lila);
+            font-weight: 700;
+        }
+        
+        .price-text {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        .bullet-point-container {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+        }
+
+        .bullet-point-container img {
+            width: 24px;
+            height: 24px;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+
+        .bullet-point-container p {
+            margin: 0;
+            font-size: 1.1rem;
+        }
+
+        .image-placeholder, .video-placeholder {
+            width: 100%;
+            height: auto;
+            max-height: 400px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-lila);
+            font-weight: 600;
+            font-size: 1.5rem;
+            text-align: center;
+            overflow: hidden;
+        }
+        
+        .image-placeholder img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .video-placeholder video {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            display: block;
+        }
+        
+        .section-lila-claro {
+            background-color: var(--color-lila-claro);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            margin-bottom: 20px;
+        }
+
+        .guarantee-box {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--color-lila-claro);
+            border-radius: 10px;
+        }
+
+        .guarantee-box img {
+            width: 80px;
+            margin-bottom: 10px;
+        }
+        
+        /* Estilos para la sección de proyectos */
+        .projects-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .project-image {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .project-image:hover {
+            transform: scale(1.05);
+        }
+
+        /* En pantallas más grandes, fuerza 5 columnas para que no haya espacio en blanco */
+        @media (min-width: 768px) {
+            .projects-gallery {
+                grid-template-columns: repeat(5, 1fr);
+            }
+        }
+
+        .bonus-section {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: 1fr;
+        }
+        
+        @media (min-width: 768px) {
+            .bonus-section {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        .bonus-card {
+            background-color: var(--color-lila-claro);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .bonus-card img {
+            width: 100px;
+            height: auto;
+            margin-bottom: 10px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .bonus-card h4 {
+            margin: 0;
+            font-size: 1.2rem;
+            color: var(--color-lila);
+        }
+        
+        .bonus-card p {
+            margin-top: 10px;
+        }
+        
+        .stack-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            background-color: var(--color-lila-claro);
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+        
+        .stack-item img {
+            width: 60px;
+            height: auto;
+            margin-right: 15px;
+        }
+        
+        .stack-item h4 {
+            margin: 0;
+        }
+        
+        .final-cta {
+            background-color: var(--color-naranja);
+            color: var(--color-negro);
+            padding: 20px;
+            text-align: center;
+            border-radius: 15px;
+        }
+
+        /* Animación para el texto de descuento */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .discount-animation {
+            animation: pulse 1.5s infinite;
+            display: inline-block;
+        }
+
+        /* Animación para los botones */
+        @keyframes button-pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.01); }
+            100% { transform: scale(1); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header class="section header-with-bg" style="text-align: center;">
+            <p class="pre-headline" style="color: var(--color-blanco); font-weight: 600;">¿Cansada de tutoriales confusos y bolsos que no quedan como esperabas?</p>
+            <h1>Cómo Crear Bolsos de Trapillo <br> Exclusivos y Profesionales en 7 Días <br> <span style="font-size: 1.5rem; display: block; margin-top: 10px; font-weight: 400;">Sin perder tiempo con patrones genéricos y sin miedo a que tu inversión en materiales sea en vano.</span></h1>
+            <a href="https://go.hotmart.com/F100697565E?ap=65cd" class="cta-button">¡Quiero Mis Bolsos Únicos Ahora!</a>
+        </header>
+
+        <div class="section">
+            <h2 style="color: var(--color-lila);">La historia que tal vez te suene familiar...</h2>
+            <p>Has visto esos bolsos de trapillo en redes sociales, tan hermosos y únicos, y te has dicho: "Yo puedo hacer eso". Compras el material, buscas tutoriales en YouTube, pero... algo no funciona. Los patrones son confusos, tu bolso no tiene la forma deseada, y al final, terminas con un montón de material desperdiciado y la frustración de no poder crear lo que imaginaste.</p>
+            <p><strong>Lo sé porque he estado allí.</strong> Y por eso, creé el método exacto que necesitas para transformar tu pasión en obras de arte que todas querrán tener.</p>
+            <div class="image-placeholder">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d174bc4988_0922c612e0bce5b5cd35d30eb1fcda19.jpg" alt="Bolso de trapillo terminado">
+            </div>
+        </div>
+
+        <div class="section" style="background-color: var(--color-lila-claro);">
+            <h2 style="color: var(--color-lila);">Te presento el curso: BOLSOS PREMIUM EN TRAPILLO</h2>
+            <p style="text-align: center;">Este no es otro curso genérico. Es la guía completa y definitiva para que te conviertas en una experta, capaz de crear bolsos de trapillo de alta costura, perfectos para lucirlos o para venderlos y generar ingresos extra.</p>
+
+            <div class="image-placeholder">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d17fc421e9_ImagendeWhatsApp2025-08-13alas17.54.38_8446c4cd.jpg" alt="Imagen principal del curso">
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Esto es lo que vas a lograr:</h2>
+            <div class="bullet-point-container">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d19d6784da_39461-middle.png" alt="Icono de logro">
+                <p><strong>Transformar el hilo en bolsos de diseño:</strong> Aprenderás a dominar la técnica para que tus creaciones tengan un acabado profesional y llamen la atención.</p>
+            </div>
+            <div class="bullet-point-container">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d19d6784da_39461-middle.png" alt="Icono de logro">
+                <p><strong>Independencia y confianza:</strong> Ya no dependerás de patrones ajenos. Con este curso, tendrás las habilidades para diseñar tus propios bolsos, únicos y exclusivos.</p>
+            </div>
+            <div class="bullet-point-container">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d19d6784da_39461-middle.png" alt="Icono de logro">
+                <p><strong>Generar ingresos extra:</strong> Convierte tu pasión en un negocio rentable. Aprenderás a crear bolsos que la gente quiera comprar, y te daremos las bases para empezar tu emprendimiento.</p>
+            </div>
+            <div class="bullet-point-container">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d19d6784da_39461-middle.png" alt="Icono de logro">
+                <p><strong>Un pasatiempo relajante y productivo:</strong> Descubre la terapia del tejido mientras creas piezas de arte. Un momento para ti, que además te generará un producto final valioso.</p>
+            </div>
+            <div class="bullet-point-container">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d19d6784da_39461-middle.png" alt="Icono de logro">
+                <p><strong>Ahorrar dinero:</strong> Ya no tendrás que gastar fortunas en bolsos de diseño, ¡ahora los podrás crear tú misma!</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 style="color: var(--color-lila);">Conoce los 10 Proyectos de Bolsos que Crearás</h2>
+            <p style="text-align: center;">Aquí tienes una muestra de los hermosos bolsos que podrás tejer con el conocimiento y las técnicas que aprenderás en el curso.</p>
+            <div class="projects-gallery">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d1dc817836_ImagendeWhatsApp2025-08-13alas18.20.13_3f03b9c6.jpg" alt="Bolso de trapillo proyecto 1" class="project-image">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d1e0315d70_ImagendeWhatsApp2025-08-13alas18.18.10_d13aba87.jpg" alt="Bolso de trapillo proyecto 2" class="project-image">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d1e0317881_ImagendeWhatsApp2025-08-13alas18.18.10_691ec20d.jpg" alt="Bolso de trapillo proyecto 3" class="project-image">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d1e03161fb_ImagendeWhatsApp2025-08-13alas18.18.10_04cfe713.jpg" alt="Bolso de trapillo proyecto 4" class="project-image">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d1e03202d8_ImagendeWhatsApp2025-08-13alas18.18.09_83e47d8e.jpg" alt="Bolso de trapillo proyecto 5" class="project-image">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d1e0307f90_ImagendeWhatsApp2025-08-13alas18.18.09_730726ca.jpg" alt="Bolso de trapillo proyecto 6" class="project-image">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d1e031f0a5_ImagendeWhatsApp2025-08-13alas18.18.09_60405da4.jpg" alt="Bolso de trapillo proyecto 7" class="project-image">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d1e0313ea2_ImagendeWhatsApp2025-08-13alas18.18.09_4eb0ee2a.jpg" alt="Bolso de trapillo proyecto 8" class="project-image">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/thumb_150/689d1eb1da033_ImagendeWhatsApp2025-08-13alas18.18.09_17889db4.jpg" alt="Bolso de trapillo proyecto 9" class="project-image">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d1dd1e17b7_ImagendeWhatsApp2025-08-13alas18.18.09_1df583e2.jpg" alt="Bolso de trapillo proyecto 10" class="project-image">
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 style="color: var(--color-lila);">La Oferta Irresistible</h2>
+            <div class="image-placeholder" style="max-height: 300px;">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d1bd435704_7a3bb59db8d26b0ab8ea6650b501f38a.jpg" alt="Stack de productos del curso">
+            </div>
+            <h3 style="text-align: center; margin-top: 20px;">Cuando te inscribas hoy, recibirás acceso inmediato a:</h3>
+            
+            <div class="stack-item">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d22664b154_caja-regalo-rosada-dibujos-animados-vectorial-cinta-lazo-18_1113054-3378.avif" alt="Icono de bono" onerror="this.onerror=null;this.src='https://placehold.co/60x60/f0e6fa/8a2be2?text=Bono';" >
+                <h4>El Curso Completo "Bolsos Premium en Trapillo"</h4>
+            </div>
+
+            <div class="stack-item">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d22664b154_caja-regalo-rosada-dibujos-animados-vectorial-cinta-lazo-18_1113054-3378.avif" alt="Icono de bono" onerror="this.onerror=null;this.src='https://placehold.co/60x60/f0e6fa/8a2be2?text=Bono';" >
+                <h4>BONO #1: Clase Práctica para Realizar un Fondo Interno</h4>
+            </div>
+            
+            <div class="stack-item">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d22664b154_caja-regalo-rosada-dibujos-animados-vectorial-cinta-lazo-18_1113054-3378.avif" alt="Icono de bono" onerror="this.onerror=null;this.src='https://placehold.co/60x60/f0e6fa/8a2be2?text=Bono';" >
+                <h4>BONO #2: Listado de Proveedores de Trapillo en tu País</h4>
+            </div>
+            
+            <div class="stack-item">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d22664b154_caja-regalo-rosada-dibujos-animados-vectorial-cinta-lazo-18_1113054-3378.avif" alt="Icono de bono" onerror="this.onerror=null;this.src='https://placehold.co/60x60/f0e6fa/8a2be2?text=Bono';" >
+                <h4>BONO #3: Técnica Secreta para Modificar Patrones y Aumentar Tamaños</h4>
+            </div>
+            
+            <div class="stack-item">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d22664b154_caja-regalo-rosada-dibujos-animados-vectorial-cinta-lazo-18_1113054-3378.avif" alt="Icono de bono" onerror="this.onerror=null;this.src='https://placehold.co/60x60/f0e6fa/8a2be2?text=Bono';" >
+                <h4>BONO #4: Fórmula para Sacar el Precio Final de tus Bolsos</h4>
+            </div>
+            
+            <div class="stack-item">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d22664b154_caja-regalo-rosada-dibujos-animados-vectorial-cinta-lazo-18_1113054-3378.avif" alt="Icono de bono" onerror="this.onerror=null;this.src='https://placehold.co/60x60/f0e6fa/8a2be2?text=Bono';" >
+                <h4>BONO #5: Taller Virtual para la Creación de Tapetes Gigantes</h4>
+            </div>
+            
+            <div class="stack-item">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d22664b154_caja-regalo-rosada-dibujos-animados-vectorial-cinta-lazo-18_1113054-3378.avif" alt="Icono de bono" onerror="this.onerror=null;this.src='https://placehold.co/60x60/f0e6fa/8a2be2?text=Bono';" >
+                <h4>BONO #6: Taller Virtual para la Creación de una Canasta en Trapillo</h4>
+            </div>
+            
+            <div class="stack-item">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d22664b154_caja-regalo-rosada-dibujos-animados-vectorial-cinta-lazo-18_1113054-3378.avif" alt="Icono de bono" onerror="this.onerror=null;this.src='https://placehold.co/60x60/f0e6fa/8a2be2?text=Bono';" >
+                <h4>BONO #7: Guía Express de Empaques Bonitos y Económicos</h4>
+            </div>
+            
+            <div class="stack-item">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d22664b154_caja-regalo-rosada-dibujos-animados-vectorial-cinta-lazo-18_1113054-3378.avif" alt="Icono de bono" onerror="this.onerror=null;this.src='https://placehold.co/60x60/f0e6fa/8a2be2?text=Bono';" >
+                <h4>BONO #8: Audio Motivacional "Vende con Confianza"</h4>
+            </div>
+
+            <div class="stack-item" style="background-color: var(--color-lila);">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d22e46476e_telegram-logo-telegram-logo-transparent-telegram-icon-transparent-free-free-png.webp" alt="Icono de Bono Extra" style="filter: brightness(0) invert(1);">
+                <h4 style="color: var(--color-blanco);">BONO EXTRA: Grupo de Apoyo VIP</h4>
+            </div>
+            
+            <div class="price-box">
+                <p class="price-text">El valor total de todo esto es de <span class="original-price">$169 USD</span></p>
+                <p class="price-text">Pero hoy, solo por tiempo limitado, puedes tener acceso completo por:</p>
+                <span class="discount-price">$29.9 USD</span>
+                <p class="price-text" style="margin-top: 5px;"><span class="discount-animation">¡Con un <strong style="color: var(--color-lila);">50% de descuento!</strong></span></p>
+            </div>
+            
+            <a href="https://go.hotmart.com/F100697565E?ap=65cd" class="cta-button">¡Sí, Quiero Acceder Ahora por $29.9!</a>
+        </div>
+        
+        <div class="section">
+            <h2 style="color: var(--color-lila);">Garantía de Satisfacción Total</h2>
+            <div class="guarantee-box">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d1fe7eeab9_wq1bg1gq.png" alt="Garantía de 7 días">
+                <h3>7 Días de Garantía Incondicional</h3>
+                <p>Estamos tan seguros de la calidad y el valor de este curso que te ofrecemos una <strong>garantía de 7 días.</strong> Si por alguna razón sientes que no es para ti, simplemente envíanos un correo y te devolveremos el 100% de tu dinero. Sin preguntas, sin excusas. El riesgo es completamente nuestro.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 style="color: var(--color-lila);">Algunas Preguntas Frecuentes</h2>
+            <div class="faq-container">
+                <div class="faq-item" style="margin-bottom: 15px; border-bottom: 1px solid #eee; padding-bottom: 10px;">
+                    <h4 style="margin: 0;">¿Necesito experiencia previa?</h4>
+                    <p style="margin-top: 5px;">No, el curso está diseñado para principiantes, te llevaremos de cero a experta.</p>
+                </div>
+                <div class="faq-item" style="margin-bottom: 15px; border-bottom: 1px solid #eee; padding-bottom: 10px;">
+                    <h4 style="margin: 0;">¿Qué materiales necesito?</h4>
+                    <p style="margin-top: 5px;">En el curso te explicaremos en detalle los materiales necesarios y dónde conseguirlos.</p>
+                </div>
+                <div class="faq-item" style="margin-bottom: 15px; border-bottom: 1px solid #eee; padding-bottom: 10px;">
+                    <h4 style="margin: 0;">¿Cómo accedo al curso?</h4>
+                    <p style="margin-top: 5px;">Una vez realizado el pago, recibirás acceso inmediato a la plataforma de Hotmart para que comiences de inmediato.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 style="color: var(--color-lila);">Aún te estás preguntando... ¿Por qué este curso?</h2>
+            <div class="video-placeholder">
+                <video controls autoplay muted loop>
+                    <source src="https://d1yei2z3i6k35z.cloudfront.net/14001006/689d25258d48c_Grabaci%C3%B3ndepantalla2025-08-13185041.mp4" type="video/mp4">
+                    Tu navegador no soporta el tag de video.
+                </video>
+            </div>
+            <p style="text-align: center;">Porque no es solo un curso, es la llave para convertirte en la creadora de bolsos que siempre quisiste ser. Es un atajo para evitar la frustración, el tiempo perdido y el dinero mal invertido.</p>
+            <p style="text-align: center;"><strong>No dejes pasar esta oportunidad.</strong> El descuento del 50% es por tiempo limitado. Actúa ahora y empieza a tejer tu futuro.</p>
+            <a href="https://go.hotmart.com/F100697565E?ap=65cd" class="cta-button">¡Únete a la Comunidad y Crea tu Primer Bolso Hoy!</a>
+        </div>
+        
+        <div class="final-cta">
+            <p><strong>P.S.:</strong> Recuerda, el precio con descuento es por tiempo limitado. Una vez que la promoción termine, el precio volverá a su valor original de $59.8 USD. ¡Aprovecha ahora!</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
